@@ -45,14 +45,14 @@
     },
     "fetch-latest": {
       "castcheck_version": "0.3.3",
-      "duration_s": 23.564,
+      "duration_s": 1.81,
       "exit_code": 0,
-      "finished_at": "2026-12-13T09:55:53+00:00",
-      "last_success_at": "2026-12-13T09:55:53+00:00",
-      "peak_rss_mb": 458.3,
-      "started_at": "2026-12-13T09:55:29+00:00",
+      "finished_at": "2026-12-13T17:13:01+00:00",
+      "last_success_at": "2026-12-13T17:13:01+00:00",
+      "peak_rss_mb": 249.3,
+      "started_at": "2026-12-13T17:12:59+00:00",
       "status": "ok",
-      "summary": "4/4 run(s) with data"
+      "summary": "nothing to fetch"
     },
     "prune-history": {
       "castcheck_version": "0.3.3",
@@ -175,5 +175,5 @@
       "summary": "scores=407448 pairwise=2134608 as_of=2026-12-13"
     }
   },
-  "updated_at": "2026-12-13T09:55:53+00:00"
+  "updated_at": "2026-12-13T17:13:01+00:00"
 }
