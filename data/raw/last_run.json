@@ -111,12 +111,12 @@
     },
     "truth": {
       "castcheck_version": "0.3.3",
-      "duration_s": 10.302,
+      "duration_s": 11.353,
       "exit_code": 0,
-      "finished_at": "2026-12-16T04:52:55+00:00",
-      "last_success_at": "2026-12-16T04:52:55+00:00",
-      "peak_rss_mb": 253.0,
-      "started_at": "2026-12-16T04:52:44+00:00",
+      "finished_at": "2026-12-16T07:42:22+00:00",
+      "last_success_at": "2026-12-16T07:42:22+00:00",
+      "peak_rss_mb": 257.2,
+      "started_at": "2026-12-16T07:42:10+00:00",
       "status": "ok",
       "summary": "2026-12-14: 46 rows, 23 final CLI"
     },
@@ -132,36 +132,36 @@
     },
     "truth-instant": {
       "castcheck_version": "0.3.3",
-      "duration_s": 8.257,
+      "duration_s": 7.197,
       "exit_code": 0,
-      "finished_at": "2026-12-16T04:53:09+00:00",
-      "last_success_at": "2026-12-16T04:53:09+00:00",
-      "peak_rss_mb": 226.8,
-      "started_at": "2026-12-16T04:53:00+00:00",
+      "finished_at": "2026-12-16T07:42:36+00:00",
+      "last_success_at": "2026-12-16T07:42:36+00:00",
+      "peak_rss_mb": 235.5,
+      "started_at": "2026-12-16T07:42:29+00:00",
       "status": "ok",
-      "summary": "2026-12-16: 92 instants, 23 with a value (25.0%), gap_gt35min=23 no_report=46"
+      "summary": "2026-12-16: 92 instants, 46 with a value (50.0%), no_report=46"
     },
     "truth-instant-backfill": {
       "castcheck_version": "0.3.3",
-      "duration_s": 58.605,
+      "duration_s": 54.56,
       "exit_code": 0,
-      "finished_at": "2026-12-16T04:54:07+00:00",
-      "last_success_at": "2026-12-16T04:54:07+00:00",
-      "peak_rss_mb": 230.7,
-      "started_at": "2026-12-16T04:53:09+00:00",
+      "finished_at": "2026-12-16T07:43:31+00:00",
+      "last_success_at": "2026-12-16T07:43:31+00:00",
+      "peak_rss_mb": 234.6,
+      "started_at": "2026-12-16T07:42:36+00:00",
       "status": "ok",
       "summary": "2026-12-06..2026-12-14: 828 instants, 825 with a value (99.6%), gap_gt35min=3, 23 station(s)"
     },
     "truth-qc": {
       "castcheck_version": "0.3.3",
-      "duration_s": 0.149,
+      "duration_s": 0.203,
       "exit_code": 0,
-      "finished_at": "2026-12-16T04:54:08+00:00",
-      "last_success_at": "2026-12-16T04:54:08+00:00",
-      "peak_rss_mb": 256.2,
-      "started_at": "2026-12-16T04:54:08+00:00",
+      "finished_at": "2026-12-16T07:43:31+00:00",
+      "last_success_at": "2026-12-16T07:43:31+00:00",
+      "peak_rss_mb": 263.4,
+      "started_at": "2026-12-16T07:43:31+00:00",
       "status": "ok",
-      "summary": "682 checked, 1 implausible, 0 revised, 0 cf6, 1 dropped"
+      "summary": "692 checked, 1 implausible, 0 revised, 0 cf6, 1 dropped"
     },
     "verify": {
       "castcheck_version": "0.3.3",
@@ -175,5 +175,5 @@
       "summary": "scores=407448 pairwise=2134608 as_of=2026-12-16"
     }
   },
-  "updated_at": "2026-12-16T05:12:48+00:00"
+  "updated_at": "2026-12-16T07:43:31+00:00"
 }
