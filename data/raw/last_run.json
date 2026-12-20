@@ -111,12 +111,12 @@
     },
     "truth": {
       "castcheck_version": "0.3.3",
-      "duration_s": 35.808,
+      "duration_s": 5.67,
       "exit_code": 0,
-      "finished_at": "2026-12-19T23:02:02+00:00",
-      "last_success_at": "2026-12-19T23:02:02+00:00",
-      "peak_rss_mb": 158.4,
-      "started_at": "2026-12-19T23:01:26+00:00",
+      "finished_at": "2026-12-20T15:48:37+00:00",
+      "last_success_at": "2026-12-20T15:48:37+00:00",
+      "peak_rss_mb": 257.1,
+      "started_at": "2026-12-20T15:48:32+00:00",
       "status": "ok",
       "summary": "2026-12-18: 46 rows, 23 final CLI"
     },
@@ -132,34 +132,34 @@
     },
     "truth-instant": {
       "castcheck_version": "0.3.3",
-      "duration_s": 4.813,
+      "duration_s": 2.459,
       "exit_code": 0,
-      "finished_at": "2026-12-19T23:02:08+00:00",
-      "last_success_at": "2026-12-19T23:02:08+00:00",
-      "peak_rss_mb": 152.3,
-      "started_at": "2026-12-19T23:02:03+00:00",
+      "finished_at": "2026-12-20T15:48:43+00:00",
+      "last_success_at": "2026-12-20T15:48:43+00:00",
+      "peak_rss_mb": 241.2,
+      "started_at": "2026-12-20T15:48:40+00:00",
       "status": "ok",
-      "summary": "2026-12-18: 92 instants, 91 with a value (98.9%), gap_gt35min=1"
+      "summary": "2026-12-20: 92 instants, 69 with a value (75.0%), gap_gt35min=22 no_report=1"
     },
     "truth-instant-backfill": {
       "castcheck_version": "0.3.3",
-      "duration_s": 56.568,
+      "duration_s": 54.469,
       "exit_code": 0,
-      "finished_at": "2026-12-19T23:03:06+00:00",
-      "last_success_at": "2026-12-19T23:03:06+00:00",
-      "peak_rss_mb": 151.2,
-      "started_at": "2026-12-19T23:02:10+00:00",
+      "finished_at": "2026-12-20T15:49:38+00:00",
+      "last_success_at": "2026-12-20T15:49:38+00:00",
+      "peak_rss_mb": 243.0,
+      "started_at": "2026-12-20T15:48:43+00:00",
       "status": "ok",
-      "summary": "2026-12-09..2026-12-17: 828 instants, 804 with a value (97.1%), gap_gt35min=24, 23 station(s)"
+      "summary": "2026-12-10..2026-12-18: 828 instants, 804 with a value (97.1%), gap_gt35min=24, 23 station(s)"
     },
     "truth-qc": {
       "castcheck_version": "0.3.3",
-      "duration_s": 0.831,
+      "duration_s": 0.228,
       "exit_code": 0,
-      "finished_at": "2026-12-19T23:03:08+00:00",
-      "last_success_at": "2026-12-19T23:03:08+00:00",
-      "peak_rss_mb": 169.7,
-      "started_at": "2026-12-19T23:03:08+00:00",
+      "finished_at": "2026-12-20T15:49:38+00:00",
+      "last_success_at": "2026-12-20T15:49:38+00:00",
+      "peak_rss_mb": 265.0,
+      "started_at": "2026-12-20T15:49:38+00:00",
       "status": "ok",
       "summary": "705 checked, 1 implausible, 0 revised, 0 cf6, 1 dropped"
     },
@@ -175,5 +175,5 @@
       "summary": "scores=407448 pairwise=2134608 as_of=2026-12-19"
     }
   },
-  "updated_at": "2026-12-20T15:26:12+00:00"
+  "updated_at": "2026-12-20T15:49:38+00:00"
 }
