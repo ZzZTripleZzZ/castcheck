@@ -111,12 +111,12 @@
     },
     "truth": {
       "castcheck_version": "0.3.3",
-      "duration_s": 5.239,
+      "duration_s": 6.057,
       "exit_code": 0,
-      "finished_at": "2026-12-29T18:16:51+00:00",
-      "last_success_at": "2026-12-29T18:16:51+00:00",
-      "peak_rss_mb": 251.2,
-      "started_at": "2026-12-29T18:16:46+00:00",
+      "finished_at": "2026-12-29T22:08:08+00:00",
+      "last_success_at": "2026-12-29T22:08:08+00:00",
+      "peak_rss_mb": 254.1,
+      "started_at": "2026-12-29T22:08:02+00:00",
       "status": "ok",
       "summary": "2026-12-27: 46 rows, 23 final CLI"
     },
@@ -132,34 +132,34 @@
     },
     "truth-instant": {
       "castcheck_version": "0.3.3",
-      "duration_s": 2.659,
+      "duration_s": 3.135,
       "exit_code": 0,
-      "finished_at": "2026-12-29T18:16:57+00:00",
-      "last_success_at": "2026-12-29T18:16:57+00:00",
-      "peak_rss_mb": 234.4,
-      "started_at": "2026-12-29T18:16:55+00:00",
+      "finished_at": "2026-12-29T22:08:15+00:00",
+      "last_success_at": "2026-12-29T22:08:15+00:00",
+      "peak_rss_mb": 236.7,
+      "started_at": "2026-12-29T22:08:12+00:00",
       "status": "ok",
-      "summary": "2026-12-29: 92 instants, 69 with a value (75.0%), gap_gt35min=23"
+      "summary": "2026-12-29: 92 instants, 92 with a value (100.0%)"
     },
     "truth-instant-backfill": {
       "castcheck_version": "0.3.3",
-      "duration_s": 100.956,
+      "duration_s": 108.528,
       "exit_code": 0,
-      "finished_at": "2026-12-29T18:18:39+00:00",
-      "last_success_at": "2026-12-29T18:18:39+00:00",
-      "peak_rss_mb": 229.6,
-      "started_at": "2026-12-29T18:16:58+00:00",
+      "finished_at": "2026-12-29T22:10:04+00:00",
+      "last_success_at": "2026-12-29T22:10:04+00:00",
+      "peak_rss_mb": 233.2,
+      "started_at": "2026-12-29T22:08:15+00:00",
       "status": "ok",
       "summary": "2026-12-19..2026-12-27: 828 instants, 826 with a value (99.8%), gap_gt35min=2 suspect=1, 23 station(s)"
     },
     "truth-qc": {
       "castcheck_version": "0.3.3",
-      "duration_s": 0.164,
+      "duration_s": 0.197,
       "exit_code": 0,
-      "finished_at": "2026-12-29T18:18:39+00:00",
-      "last_success_at": "2026-12-29T18:18:39+00:00",
-      "peak_rss_mb": 252.9,
-      "started_at": "2026-12-29T18:18:39+00:00",
+      "finished_at": "2026-12-29T22:10:04+00:00",
+      "last_success_at": "2026-12-29T22:10:04+00:00",
+      "peak_rss_mb": 255.0,
+      "started_at": "2026-12-29T22:10:04+00:00",
       "status": "ok",
       "summary": "691 checked, 0 implausible, 0 revised, 0 cf6, 0 dropped"
     },
@@ -175,5 +175,5 @@
       "summary": "scores=407448 pairwise=2134608 as_of=2026-12-19"
     }
   },
-  "updated_at": "2026-12-29T18:18:39+00:00"
+  "updated_at": "2026-12-29T22:10:04+00:00"
 }
